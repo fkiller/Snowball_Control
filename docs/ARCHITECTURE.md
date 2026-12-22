@@ -8,6 +8,8 @@ This document serves as the **Single Source of Truth (SSOT)** governing the desi
 
 ---
 
+On macOS, each OpenCode CLI version or model query runs with a private temporary directory. The middleware removes it after success or failure, including timeouts. The 30-second refresh still checks the installed CLI.
+
 ## Product Philosophy: inter-Harness Local Control
 
 **Snowball is an inter-Harness local control interface: the user stays in control while moving between AI harnesses on their own computers.** Codex, AGY, and OpenCode share a physical desk terminal and local Web Supervisor for navigation, observation, and supported native actions. Here, **inter-Harness** means a common user control surface across harnesses, with a deliberate choice of `Machine > Harness > Project > Session` as the destination for work from the independent MK20 terminal.
